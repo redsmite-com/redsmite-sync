@@ -1,0 +1,11 @@
+{
+  "id": "redsmite-sync",
+  "name": "Redsmite Sync",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "Synchronise automatiquement vos CRs Redsmite dans votre vault Obsidian",
+  "author": "Redsmite",
+  "authorUrl": "https://redsmite.com",
+  "fundingUrl": "",
+  "isDesktopOnly": true
+}
