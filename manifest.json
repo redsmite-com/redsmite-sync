@@ -3,7 +3,7 @@
   "name": "Redsmite Sync",
   "version": "1.0.0",
   "minAppVersion": "0.15.0",
-  "description": "Synchronise automatiquement vos comptes-rendus dans votre vault Obsidian.",
+  "description": "Synchronise automatiquement vos comptes-rendus Redsmite dans votre vault.",
   "author": "Redsmite",
   "authorUrl": "https://redsmite.com",
   "fundingUrl": "",
